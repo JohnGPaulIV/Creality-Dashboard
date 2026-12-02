@@ -1,26 +1,77 @@
 @import "tailwindcss";
 
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+    --background: #0d141b;
+    --card: #17222d;
+    --panel: #132126;
+    --border-color: #2a3947;
+
+    --primary: #eaf2f8;
+    --secondary: #9eb0c0;
+
+    --selected: #52d4ec;
+
+    --ok: #55d6a0;
+    --warn: #f5be55;
+    --err: #ff707a;
+
+    --base: "Inter";
+
+    --border-radius: 12px;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+    --color-background: var(--background);
+    --color-card: var(--card);
+    --color-panel: var(--panel);
+    --color-border: var(--border-color);
+
+    --color-primary: var(--primary);
+    --color-secondary: var(--secondary);
+
+    --color-selected: var(--selected);
+
+    --color-ok: var(--ok);
+    --color-warn: var(--warn);
+    --color-err: var(--err);
+
+    --font-base: var(--base);
+
+    --radius-border: var(--border-radius);
 }
+
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #0d141b;
+    --card: #17222d;
+    --panel: #132126;
+    --border-color: #2a3947;
+
+    --primary: #eaf2f8;
+    --secondary: #9eb0c0;
+
+    --selected: #52d4ec;
+
+    --ok: #55d6a0;
+    --warn: #f5be55;
+    --err: #ff707a;
+
+    --base: "Inter";
+
+    --border-radius: 12px;
   }
 }
 
+
+* {
+  box-sizing: border-box;
+}
+
 body {
+  margin: 0;
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--primary);
+  font: 14px/1.45 "Segoe UI", system-ui, sans-serif;
 }
