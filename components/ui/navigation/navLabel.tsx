@@ -16,11 +16,15 @@ export default function NavLabel({
     icon: LucideIcon | null;
 }) {
     return (
-        <Link href={href} className={`w-full px-4`}>
-            <div id={id} className={`flex rounded-lg p-2 justify-start items-center font-bold text-[18px] gap-2 ${active ? "bg-selected/30" : ""}`}>
-                {Icon && <Icon className="size-6" />}
-                <span>{title}</span>
-            </div>
+        <Link
+            id={id}
+            href={href}
+            aria-current={active ? "page" : undefined}
+            className={`flex items-center gap-2 rounded-lg px-3 py-2 text-lg font-bold transition-colors ${active ? "bg-selected/30" : "hover:bg-selected/10"
+                }`}
+        >
+            {Icon && <Icon className={`size-6 shrink-0`} />}
+            <span className={`truncate`}>{title}</span>
         </Link>
     )
 }
