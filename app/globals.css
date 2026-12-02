@@ -6,6 +6,10 @@
     --card: #17222d;
     --panel: #132126;
     --border-color: #2a3947;
+    --main-background: #0a1b21;
+    /* --main-background: #133641; */
+    --nav-background: #0b151c;
+    --select-background: #132026;
 
     --primary: #eaf2f8;
     --secondary: #9eb0c0;
@@ -22,10 +26,13 @@
 }
 
 @theme inline {
-    --color-background: var(--background);
+    /* --color-background: var(--background); */
+    --color-background: var(--main-background);
     --color-card: var(--card);
     --color-panel: var(--panel);
     --color-border: var(--border-color);
+    --color-select: var(--select-background);
+    --color-nav: var(--nav-background);
 
     --color-primary: var(--primary);
     --color-secondary: var(--secondary);
@@ -71,7 +78,7 @@
 
 body {
   margin: 0;
-  background: var(--background);
+  background: var(--main-background);
   color: var(--primary);
   font: 14px/1.45 "Segoe UI", system-ui, sans-serif;
 }

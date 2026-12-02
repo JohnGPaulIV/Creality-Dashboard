@@ -79,7 +79,7 @@ export default function DeviceSelector({
                 id={listId}
                 style={{ positionAnchor: anchorName } as CSSProperties}
                 className={`fixed z-50 [position-area:bottom_center] mt-1 grid w-[calc(100%-4px)] rounded-sm
-                    border border-border bg-background shadow-xl transition-[grid-template-rows,visibility]
+                    border border-border bg-select shadow-xl transition-[grid-template-rows,visibility]
                     duration-200 ease-in-out ${open ? "visible grid-rows-1" : "invisible grid-rows-0"
                     }`}
             >

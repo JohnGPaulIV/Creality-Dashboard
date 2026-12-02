@@ -49,7 +49,7 @@ export default function ComputerNav({
     const [selectedId, setSelectedId] = useState<string | undefined>(DEVICES[0]?.id);
 
     return (
-        <nav id="navbar" className={`flex h-screen w-56.25 flex-col gap-1 bg-card px-2.5 py-4`}>
+        <nav id="navbar" className={`flex h-screen w-56.25 flex-col gap-1 bg-nav px-2.5 py-4`}>
             <div className={`mb-3 flex items-center justify-center gap-2 text-2xl font-bold`}>
                 <Atom className={`size-8 stroke-selected`} />
                 <span>{APP_CONFIG.appName}</span>
